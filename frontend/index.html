@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Agriculture Dashboard</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        body {
+            margin: 10px;
+            padding: 10px;
+        }
+        #moistureChart {
+            max-height: 80vh;
+            width: auto;
+        }
+        button {
+            margin: 5px;
+            padding: 10px 20px;
+            font-size: 16px;
+            color: green;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Smart Agriculture Monitoring</h1>
+    <canvas id="moistureChart"></canvas>
+    <script src="script.js"></script>
+    <h2>Predicted Yield</h2>
+    <div id="yield"></div>
+    <div id="actuators" style="display:none;">
+        <h2>Manual Control</h2>
+        <button id="pumpBtn" onclick="toggleActuator('pump')">Pump OFF</button>
+        <button id="fanBtn" onclick="toggleActuator('fan')">Fan OFF</button>
+        <button id="lightsBtn" onclick="toggleActuator('lights')">Lights OFF</button>
+    </div>
+</body>
+</html>
